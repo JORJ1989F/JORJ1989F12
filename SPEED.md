@@ -12,9 +12,9 @@ Every page in this repo was loaded and timed. The slow ones were profiled, and t
 
 | Game | Ready before | Ready now | Changes |
 |---|---:|---:|---:|
-| Liberty ’95 Remastered | 3.7 s | 3.1 s | 14 |
+| Liberty ’95: October | 3.7 s | 3.1 s | 14 |
 
-## Liberty ’95 Remastered
+## Liberty ’95: October
 `games/liberty-95-4k/`
 
 1. Every shader the first view needs is started at once, so the graphics driver builds them side by side instead of one after another.

@@ -6,11 +6,11 @@
   <meta name="theme-color" content="#101717">
   <meta name="author" content="Jack Orville Rose Jr">
   <!-- Produced by Jack Orville Rose Jr -->
-  <title>Liberty ’95 Remastered</title>
+  <title>Liberty ’95: October</title>
   <link rel="icon" href="art/icon.png">
   <link rel="stylesheet" href="style.css">
   <script src="../shared/needs3d.js"></script>
-  <script src="../shared/hubpad.js" data-app="liberty-95-4k"></script>
+  <script src="../shared/hubpad.js" data-app="weird-games/games/liberty-95"></script>
   <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/addons/"}}</script>
 <!-- speed: made by speed/tune.mjs, do not edit by hand -->
 <script>/* music comes after pictures and code */(function(f){window.fetch=function(u,o){return typeof u==='string'&&/\.(mp3|ogg|m4a|wav)(\?|$)/i.test(u)&&!(o&&o.priority)?f.call(this,u,Object.assign({priority:'low'},o)):f.apply(this,arguments)}})(window.fetch)</script>
@@ -119,7 +119,7 @@
     <section class="screen-wrap" aria-label="Game screen">
       <canvas id="game" width="600" height="496" aria-label="City map"></canvas>
       <div id="title-screen" class="overlay title-screen">
-        <h1>Liberty <em>’95</em></h1>
+        <h1>Liberty <em>’95</em><small>October</small></h1>
         <p class="title-sub">The city is yours. The parking is not.</p>
         <div class="title-actions"><button id="start-btn" class="main-button">Start story</button><button id="taxi-btn" class="secondary-button">Taxi shift</button><button id="demo-btn" class="secondary-button">Watch demo</button></div>
         <div class="save-note" id="save-note"></div>
@@ -153,7 +153,6 @@
       <div class="wanted-chip"><strong id="wanted" aria-label="Police heat">☆☆☆☆☆</strong></div>
     </footer>
   </main>
-  <script src="../shared/stamp.js" data-updated="2026-12-26 05:31 ET"></script>
   <script type="module" src="view.js"></script>
 </body>
 </html>

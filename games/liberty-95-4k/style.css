@@ -1,4 +1,4 @@
-/* Liberty '95 Remastered. Square corners throughout. Produced by Jack Orville Rose Jr */
+/* Liberty '95: October. Square corners throughout. Produced by Jack Orville Rose Jr */
 @font-face{font-family:Barlow;font-weight:500;src:url(fonts/barlow-500.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Barlow;font-weight:700;src:url(fonts/barlow-700.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Barlow Condensed";font-weight:700 800;src:url(fonts/barlow-condensed-700.woff2) format("woff2");font-display:swap}
@@ -8,7 +8,7 @@
 .game-shell{position:fixed;inset:0;pointer-events:none}.game-shell button,.overlay{pointer-events:auto}button{font:inherit;color:inherit;border:0;cursor:pointer;min-height:44px}button:focus-visible{outline:3px solid #ffd27a;outline-offset:2px}.hidden{display:none!important}
 .overlay{position:absolute;inset:0;display:flex;flex-direction:column}
 .title-screen{justify-content:flex-end;padding:clamp(20px,5vw,80px);background:linear-gradient(90deg,rgba(8,9,12,.78),rgba(8,9,12,.25) 52%,transparent 75%)}
-.title-screen h1{margin:0;font:italic 800 clamp(64px,12vw,190px)/.86 "Barlow Condensed",sans-serif;letter-spacing:-.02em}.title-screen h1 em{color:#ffb648}.title-sub{margin:14px 0 26px;font-size:clamp(18px,1.8vw,26px);max-width:30em}
+.title-screen h1{margin:0;font:italic 800 clamp(64px,12vw,190px)/.86 "Barlow Condensed",sans-serif;letter-spacing:-.02em}.title-screen h1 em{color:#ffb648}.title-screen h1 small{display:block;margin-top:.22em;font-size:.44em;line-height:1;letter-spacing:0}.title-sub{margin:14px 0 26px;font-size:clamp(18px,1.8vw,26px);max-width:30em}
 .title-actions{display:flex;flex-wrap:wrap;gap:12px}.main-button,.secondary-button{padding:0 26px;min-height:56px;font-weight:700;font-size:19px}.main-button{background:#ffb648;color:#1c1204}.main-button:hover{background:#ffc974}.secondary-button{background:rgba(12,14,16,.8);color:#f6f0e0}.secondary-button:hover{background:#262b2e}
 .save-note{margin-top:18px;color:#ffe2ad}.title-controls{margin-top:6px;color:#d8d2c4;font-size:15px}.title-credit{margin-top:14px;font-size:15px;color:#b9b3a6}
 .mission-intro,.clear-screen{align-items:flex-start;justify-content:center;padding:clamp(16px,5vw,80px);background:linear-gradient(90deg,rgba(8,9,12,.72),rgba(8,9,12,.15) 70%)}
@@ -21,3 +21,6 @@
 .touch-controls{display:none}@media(pointer:coarse){.touch-controls{display:flex;position:absolute;left:0;right:0;bottom:66px;padding:0 14px;justify-content:space-between;align-items:flex-end;pointer-events:none}.dpad{text-align:center}.dpad button,.touch-actions button{width:62px;height:62px;margin:3px;background:rgba(12,14,16,.55);font-size:20px;touch-action:none}.touch-actions button{width:74px;font-size:15px}#game{top:86px;bottom:auto}.game-shell:has(.overlay:not(.hidden)) .touch-controls{display:none}.title-controls{display:none}}
 @media(max-width:760px){.hudbar{gap:12px;padding-right:70px;flex-wrap:wrap}.district-chip{display:none}.hudbar strong{font-size:18px}.cash-chip strong{font-size:22px}}
 @media(max-height:520px){.title-screen h1{font-size:64px}.intro-card{padding:16px 20px}.title-sub{margin:6px 0 12px}}
+
+@media(max-width:600px),(max-height:560px){.title-screen{padding-bottom:62px}}
+@media(max-width:480px){.dpad>div,.dpad div{display:flex;flex-wrap:nowrap}.dpad button{width:50px;min-width:0;padding:0}.touch-actions button{min-width:0;width:74px;padding:0}}
