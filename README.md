@@ -2,11 +2,14 @@
 
 **Liberty ’95: October**. Charleston, West Virginia, October 1995. The whole city in 3D, from the Capitol dome to South Hills in full color.
 
+**Liberty ’95: October Beta**. The same city with everybody as a stuffed animal: real fur, button eyes and the same jobs. A switch in the picture settings brings the people back.
+
 Part of [J@ck's Projects](https://jorj1989f.github.io/JORJ1989F10/).
 
 | Title | Folder | Size | First version |
 | --- | --- | --- | --- |
 | Liberty ’95: October | `games/liberty-95-4k/` | 17 MB | [Liberty ’95](https://jorj1989f.github.io/JORJ1989F03/games/liberty-95/) |
+| Liberty ’95: October Beta | `games/liberty-95-4k-beta/` | 14 MB + 20 MB | [Liberty ’95](https://jorj1989f.github.io/JORJ1989F03/games/liberty-95/) |
 
 ## Turn the site on
 
